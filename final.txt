@@ -1,2 +1,4 @@
 water
 water guard
+energy saver
+fire fighter
